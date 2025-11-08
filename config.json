@@ -1,0 +1,8 @@
+{
+    "save_model_name": "ppo-LunarLander-v3",
+    "hf_username": "SKyrylo",
+    "hf_token": "hf_...", // Replace with your HF_TOKEN
+
+    "n_eval_episodes": 10,
+    "deterministic": true
+}

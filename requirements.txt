@@ -1,0 +1,4 @@
+﻿swig
+gymnasium[box2d]
+stable_baselines3
+huggingface_hub
